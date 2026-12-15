@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "exe": "LastLight.exe",
-  "notes": "[b]Update 27 - Alchemy & Arsenal[/b]\n[b]Potions[/b] (brew at a fire: Crafting > Potions, or buy from traders; drink from the inventory, P = health potion):\n- Health Potion (4 berries, 1 glowcap): +60 HP instantly.\n- Swiftness Potion (3 berries, 1 carrot): 35% faster for 60 s.\n- Might Potion (2 meat, 1 crystal): +50% damage for 45 s.\n- Night-Eye Potion (2 glowcaps, 1 fish): reveals creatures hiding in grass and shades, brighter caves, 90 s.\n- Warmth Potion (1 pumpkin, 2 berries): ignore freezing cold and desert sun for 2 minutes.\nActive potions show with their timers at the top-left.\n\n[b]New weapons[/b] (craft at a fire or buy from traders in later zones):\n- War Hammer: slow, heavy hits that send enemies flying (with a crunch, shake and hit-freeze).\n- Twin Daggers: very fast stabs, +15% critical chance.\n- Reaper Scythe: hits everything around you and mows grass.\n- Crossbow: powerful bolts that pierce through up to 3 enemies (uses arrows).\n- Ember Staff: hurls fireballs, no ammo - each cast costs stamina.",
+  "notes": "[b]Update 28 - Animated world art[/b]\n- Trees (all biomes + Ancient Golden Tree), bushes, campfires, tall grass and tufts, rocks and void crystals now use hand-painted animated sprites (res://assets/anim, code in sprite_anim.gd). Missing sprites fall back to the old procedural art.\n- Rocks in the Greenwood, Frostlands, Dunes and Mirefen are single-frame; lava, gold-vein and crystal-vein rocks animate.",
   "news": [],
   "files": [
     {
@@ -12,10 +12,10 @@
     },
     {
       "path": "LastLight.pck",
-      "sha256": "10d8a4d373895b5a0b069c1ac0003c3c9ac7d766f855c9ea8a1a419d614e2632",
-      "size": 7889060,
-      "url": "files/10d8a4d373895b5a/LastLight.pck"
+      "sha256": "9011ef59b1140fffbda72e0989edab7add860e66d908271a34f329546b476f94",
+      "size": 13078244,
+      "url": "files/9011ef59b1140fff/LastLight.pck"
     }
   ],
-  "published": "2026-12-15T21:33:50+00:00"
+  "published": "2026-12-15T22:25:36+00:00"
 }
