@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "exe": "LastLight.exe",
-  "notes": "[b]Update 28 - Animated world art[/b]\n- Trees (all biomes + Ancient Golden Tree), bushes, campfires, tall grass and tufts, rocks and void crystals now use hand-painted animated sprites (res://assets/anim, code in sprite_anim.gd). Missing sprites fall back to the old procedural art.\n- Rocks in the Greenwood, Frostlands, Dunes and Mirefen are single-frame; lava, gold-vein and crystal-vein rocks animate.",
+  "notes": "[b]Update 29 - Painted characters with fluid movement[/b]\n- [b]New character art[/b]: all five classes (Warrior, Ranger, Woodsman, Survivor, Tinkerer) now use hand-painted sprites, and so do villagers (4 types, 30 different looks), guards, traders and Old Wren the fisher. Code in chars.gd, strips in res://assets/anim/chars.\n- [b]Fluid movement[/b]: 16-frame walk and run cycles with planted feet and body bob, frames cross-fade into each other, smooth turning (no instant flip), leaning into movement, easing back to a standing pose when you stop, breathing and weight shifts when idle.\n- [b]Actions[/b]: attacks, chopping and mining play painted attack poses with a lunge; getting hit plays a flinch; falling in battle plays a death pose. A lit torch is held in hand.\n- [b]Smoother creatures and world[/b]: animals, monsters, trees, bushes, grass, crystals and campfires now blend between frames instead of stepping, and creatures get a stride bounce while moving and breathe while standing.\n- Characters without painted art yet (the village elder) keep the old drawn figure.",
   "news": [],
   "files": [
     {
@@ -12,10 +12,10 @@
     },
     {
       "path": "LastLight.pck",
-      "sha256": "9011ef59b1140fffbda72e0989edab7add860e66d908271a34f329546b476f94",
-      "size": 13078244,
-      "url": "files/9011ef59b1140fff/LastLight.pck"
+      "sha256": "e3f47437c893a0073ab6014b694bee379df52289c97bcf1529dec16fb1f3e740",
+      "size": 18838796,
+      "url": "files/e3f47437c893a007/LastLight.pck"
     }
   ],
-  "published": "2026-12-15T22:25:36+00:00"
+  "published": "2026-12-15T23:36:09+00:00"
 }
