@@ -1,5 +1,5 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "exe": "LastLight.exe",
   "notes": "[b]Update 30 - New art[/b]\n- [b]Player[/b]: LPC character (Universal LPC Spritesheet Generator) with an outfit per class. Faces 4 ways: walking away shows your back, walking towards the camera shows your face. Whatever weapon you hold is drawn in the hand for every frame (slash, thrust for spears, shoot for bows). Credits in CREDITS_LPC.txt.\n- [b]Creatures[/b] from CraftPix packs: deer, boars, hares, wolves (4 directions, steps match their speed), roosters at coops, slimes, zombies (ghouls), crawling zombies (runners), minotaurs (brutes and bosses), mummies, hyenas, scorpions, snakes (bog lurkers), vultures (wisps).\n- [b]Icons[/b] for items and the skill tree, [b]village clutter[/b] (barrels, carts, hay, crates...), quest board and supply crates.\n- [b]UI[/b]: Golden UI bars, panels, slots and minimap ring.\n\n### Credits\n- Golden UI - Bigger Than Ever Edition by Michele \"Buch\" Bucelli, licensed CC-BY-SA 3.0.\n- Player: LPC artists (see CREDITS_LPC.txt), CC-BY-SA 3.0 / OGA-BY 3.0 / GPL 3.0. Creatures, icons, props: CraftPix.net free packs. Extra item icons: Krzysztof \"Ravenmore\" Dycha (dycha.net).",
   "news": [],
@@ -12,10 +12,10 @@
     },
     {
       "path": "LastLight.pck",
-      "sha256": "210d000d1fe069cc1a517a2d0051c05718cc79279905956093b5c8c3e795a79d",
+      "sha256": "faf94daa4dc1d32dade472afc17815fd8e90e20ef9f444c510558dbc10043fd3",
       "size": 19529424,
-      "url": "files/210d000d1fe069cc/LastLight.pck"
+      "url": "files/faf94daa4dc1d32d/LastLight.pck"
     }
   ],
-  "published": "2026-12-16T01:07:35+00:00"
+  "published": "2026-12-16T04:14:52+00:00"
 }
