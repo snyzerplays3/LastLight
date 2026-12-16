@@ -1,21 +1,21 @@
 {
-  "version": "1.0.15",
+  "version": "1.0.16",
   "exe": "LastLight.exe",
   "notes": "[b]Update 30 - New art[/b]\n- [b]Player[/b]: LPC character (Universal LPC Spritesheet Generator) with an outfit per class. Faces 4 ways: walking away shows your back, walking towards the camera shows your face. Whatever weapon you hold is drawn in the hand for every frame (slash, thrust for spears, shoot for bows). Credits in CREDITS_LPC.txt.\n- [b]Creatures[/b] from CraftPix packs: deer, boars, hares, wolves (4 directions, steps match their speed), roosters at coops, slimes, zombies (ghouls), crawling zombies (runners), minotaurs (brutes and bosses), mummies, hyenas, scorpions, snakes (bog lurkers), vultures (wisps).\n- [b]Icons[/b] for items and the skill tree, [b]village clutter[/b] (barrels, carts, hay, crates...), quest board and supply crates.\n- [b]UI[/b]: Golden UI bars, panels, slots and minimap ring.\n\n### Credits\n- Golden UI - Bigger Than Ever Edition by Michele \"Buch\" Bucelli, licensed CC-BY-SA 3.0.\n- Player: LPC artists (see CREDITS_LPC.txt), CC-BY-SA 3.0 / OGA-BY 3.0 / GPL 3.0. Creatures, icons, props: CraftPix.net free packs. Extra item icons: Krzysztof \"Ravenmore\" Dycha (dycha.net).",
   "news": [],
   "files": [
     {
       "path": "LastLight.exe",
-      "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
-      "size": 104544768,
-      "url": "files/582330ed96d4981b/LastLight.exe"
+      "sha256": "eb2cc2bae5ba3f49fb2e6ef3d0a83dbae81e9e52e2182a025f01ec422c739c69",
+      "size": 104602112,
+      "url": "files/eb2cc2bae5ba3f49/LastLight.exe"
     },
     {
       "path": "LastLight.pck",
-      "sha256": "e2ddadb75811ddf0d8fec1f984607f2b47d38c830a6185090c6931c0a43357a3",
+      "sha256": "c8398a6f37fbb1cf3daf19c16ee8c0794c3bbec53a1295d58d5a6a311c01acb2",
       "size": 36845572,
-      "url": "files/e2ddadb75811ddf0/LastLight.pck"
+      "url": "files/c8398a6f37fbb1cf/LastLight.pck"
     }
   ],
-  "published": "2026-12-16T11:58:42+00:00"
+  "published": "2026-12-16T12:01:45+00:00"
 }
