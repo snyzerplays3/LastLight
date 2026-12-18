@@ -1,7 +1,7 @@
 {
-  "version": "1.0.19",
+  "version": "1.0.20",
   "exe": "LastLight.exe",
-  "notes": "[b]Update 30 - New art[/b]\n- [b]Player[/b]: LPC character (Universal LPC Spritesheet Generator) with an outfit per class. Faces 4 ways: walking away shows your back, walking towards the camera shows your face. Whatever weapon you hold is drawn in the hand for every frame (slash, thrust for spears, shoot for bows). Credits in CREDITS_LPC.txt.\n- [b]Creatures[/b] from CraftPix packs: deer, boars, hares, wolves (4 directions, steps match their speed), roosters at coops, slimes, zombies (ghouls), crawling zombies (runners), minotaurs (brutes and bosses), mummies, hyenas, scorpions, snakes (bog lurkers), vultures (wisps).\n- [b]Icons[/b] for items and the skill tree, [b]village clutter[/b] (barrels, carts, hay, crates...), quest board and supply crates.\n- [b]UI[/b]: Golden UI bars, panels, slots and minimap ring.\n\n### Credits\n- Golden UI - Bigger Than Ever Edition by Michele \"Buch\" Bucelli, licensed CC-BY-SA 3.0.\n- Player: LPC artists (see CREDITS_LPC.txt), CC-BY-SA 3.0 / OGA-BY 3.0 / GPL 3.0. Creatures, icons, props: CraftPix.net free packs. Extra item icons: Krzysztof \"Ravenmore\" Dycha (dycha.net).",
+  "notes": "[b]Update 31 - The Ink Blight[/b]\n- [b]New boss: the Ink Blight[/b] (1,000 HP, 36 damage) in the Void Reach. It lives in an [b]ink arena[/b]: a pool of swirling ink with a pond and a dashed ring on the ground. Step inside and it wakes; the ring turns red; it cannot leave the arena, and it loses you if you flee.\n- [b]Sanity aura[/b]: while the fight is on, standing in the arena drains 3.1 sanity per minute.\n- [b]Boss bar[/b] at the top of the screen with its name and exact health.\n- [b]Examine[/b]: hover the mouse over any boss to see its health, damage and (for the Ink Blight) its sanity aura.",
   "news": [],
   "files": [
     {
@@ -12,10 +12,10 @@
     },
     {
       "path": "LastLight.pck",
-      "sha256": "cf4c832940bd6470ae41dfd90b142dd41130d8c255c70eac4dd337bcae19a23c",
-      "size": 32092588,
-      "url": "files/cf4c832940bd6470/LastLight.pck"
+      "sha256": "5c2db5457d64176e4faa08c4ac0f3cab9f40bb6b832e3ec621e39aa8ea740f12",
+      "size": 35178536,
+      "url": "files/5c2db5457d64176e/LastLight.pck"
     }
   ],
-  "published": "2026-12-17T05:00:42+00:00"
+  "published": "2026-12-18T11:37:23+00:00"
 }
